@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(255, 255, 255);;
+}
+.MainName{
+    background-color: rgb(255, 255, 255);
+    position: relative;   /* or absolute if needed */
+    width: 80%;          /* full width of parent */
+    height: 500px;
+    margin-top: 50px;
+    margin-left: 10%;
+
+    border: 5px solid rgb(255, 255, 255);
+    border-radius: 50px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.lizIT1{
+    margin-top: 3%;
+    margin-left: 50px;
+    width: 60%;
+    padding: 10px;
+    font-family: Verdana;
+}
+#liz{
+    font-size: 75px;
+   
+}
+.lizpic{
+    position: fixed;
+    top: 2;
+    bottom: 0;
+    right: 0;
+   margin-bottom: 80px;
+   margin-right: 80px;
+   border-radius: 10px;
+   
+}
+.githublogo{
+    bottom: 0;
+    left: 0;
+    margin-top: 1%;
+    margin-left: 10%;
+}
+#text-1{
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
